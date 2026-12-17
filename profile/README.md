@@ -13,29 +13,17 @@
 
 Projects created with a love for developers.
 
-### Currently working on
+<a href="https://slashcommander.com"><img src="https://raw.githubusercontent.com/SignalFlames/.github/main/profile/assets/slashcommander-logo.png" alt="Slash Commander logo" width="164" align="left" /></a>
 
-<table>
-<tr>
-<td width="132" align="center"><a href="https://slashcommander.com"><img src="https://raw.githubusercontent.com/SignalFlames/.github/main/profile/assets/slashcommander-logo.png" alt="Slash Commander logo" width="112" /></a></td>
-<td>
+<sub><b>CURRENTLY WORKING ON</b></sub>
 <h3><a href="https://slashcommander.com">Slash Commander</a></h3>
-<p>Open-source Discord API projects for .NET.</p>
+
+Open-source Discord API projects for .NET.<br />
+<b>Built with</b>&nbsp; <a href="https://dotnet.microsoft.com"><img src="https://raw.githubusercontent.com/SignalFlames/.github/main/profile/assets/tech/dotnet-logo.png" alt="" width="18" align="top" /></a>&nbsp;<a href="https://dotnet.microsoft.com">.NET</a> &nbsp;·&nbsp; <a href="https://learn.microsoft.com/dotnet/csharp/"><img src="https://raw.githubusercontent.com/SignalFlames/.github/main/profile/assets/tech/csharp-128.png" alt="" width="20" align="top" /></a>&nbsp;<a href="https://learn.microsoft.com/dotnet/csharp/">C#</a> &nbsp;&nbsp;&nbsp; <b>Made for</b>&nbsp; <a href="https://discord.com/developers/docs"><img src="https://raw.githubusercontent.com/SignalFlames/.github/main/profile/assets/tech/Discord-Symbol-Blurple.png" alt="" width="22" align="top" /></a>&nbsp;<a href="https://discord.com/developers/docs">Discord</a>
+
 <a href="https://slashcommander.com"><img alt="Website: slashcommander.com" src="https://img.shields.io/badge/Website-slashcommander.com-3078F0?style=for-the-badge&labelColor=183048&logo=data%3Aimage%2Fpng%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAIAAAADnC86AAAGeUlEQVR4nJxXS2xVRRj%2B55y5vZdCW1oKtA3QNNgQ2uBCMDEmBoMGJUJMaJWE2oSNbEhITEx0aaJLFyYmJq4UERe4E8MSIwEtEgTEQEsBedjX5ba99rb3feZ33jPntBs6ac6d5%2F%2F9j2%2F%2Bf0q3HjoKJCAACACMIUNEBuIjeoBihs%2BLGdkgUnv4kphH%2FWXo%2BoiR7kuREch1vp9FkYQRjQJfJQwJUaKlAlKoaLwDBO1mACnQNDQfu1%2BfBn%2BLP%2FQWKFrpElWaopZQH0MtGzAhEoyiFsPbgOqEp6briw7lDiDaKg2tTbd%2FMSWsSG%2FomYsrGhg%2FDsbVDL0NoIU6YDR6aPusCDvUXc8gXK4A2i%2BRXYoMl2lnjTZhtFYp74kB09sMDFr5DGI8cMxB4gyWro6pxZdNbBSrzUkEZhiAPpvQ8gt9Q%2F2h9nDMDdzVnFoWFXxMY3o88EaE4YHvY3%2BbaUxfExInOGWMEWuudg4YeotPSGlbX%2F%2BGvj4ShD4BvRCgx3GNquEJyV6%2FPnnpEsZYLU5QkSKkycRHZfpsmE737H%2Bj7%2BhQmErBs7d6pbI0NWWvgkUFRS5C0LrKeEzABqmG7n2v7RgYXB0qz2VjZ8%2FeP3cumUaItthyF9yV5x9COva8uOPwQGrtWlhVe3Lx19EzZ1ilKqCIdaoSzoF5XvXIZTVr6%2B3ddexYprUVnr1x7fP379%2F%2B7nR5Pi8sUNEW2ERbLK9T0vt83Nrbu%2Fvkycb2dlhVK8%2FO3j79%2FdzomLZVwiZSShxYtqChoWnfm%2BO5JciNqRmykE89uitrlLYI4nnSphoi5%2FPj41MjV0CnJqKCahxtgFXxUjFQ8eY5dDxbqBceuU13b6VHLqidupSoU4oYTKcLom8EslpdbEDiaOVQiWU1U1o5jpWK5MYV3PMKUE1mVqtF1SqX2drcXK%2FXC4tLfpoxNcDMMZE1AfX1dFE1F1a1sLGjx3OgvlJBbgZYxDZsBkrF8Ol0%2BPgBX%2Fv0wxOHXt9bWCzm5vPVas0rGB4SbcGoYlIQ6DATYtD1MFzT0S1jYzKzjhgLZrMQhAI7DIPsVMCBkeXm57d3b33v8Fs7tvdMTM9kn855d1QHO9X6apBqY%2BVJE2AOGGhA0QLVk8AIBlIXHtGNIo6NjeuwbSMRFt%2Fjq1PZ3OWrN%2F4eu3fk4P7jQ4N%2FXL81MZ01BDEGN%2B%2FJtB%2BIKtNYmTFI4itdbU0nlL%2BP3Ck%2FefFWLoZXfmHrmiSbxEwmndnW1Xnsnbe3ben67erNh48n0w0pwQ9ZuITz9b1oy3QOlqLFqPgP2PA67QT2srIIXjrnRC0W6YWfWec2NTE8cPD40MBfd%2B6e%2BPiziyPXGjOZD44PZ9JpDvxfYfHrb38slspKSJjZmukYLE%2F%2BwMoTyZtkEgjzyQaxGid0IIWFsHhHMSWbm%2F3k869Grt2ay%2BdFgW7AxaUSEz7jGpbFW8Yc586l63ZmuoZK%2F36DtblluEBadr4Uw7M2I7iyavIODWlkQyOpRCnl8UMZi3qtzqfTHe9mNh2wcuqLY6WHXwJWId5EPU4Co%2FfQ5PRLNZIgbQhEQmodI8jiNCSc%2FkJFumZ9QAMrLGjeUlu7qb444YwFVZ1sInTAxmjOppbujf1HMq29sfIS85lUzyYoEgTpDs5Zu6mUmymM5j3iq4MYf%2BxhrEfXtG%2FaNby%2BZx8JKKyqlfNPcjdPsVoJSBCDIEI1dGOP0SRItT53oKV776pRa0u5ictflOcemGpIVKlQ7uH3OLK6%2BC5v6nph8%2FPDAU3Dszfx31OlMPPnqdLsuKzC0lwkNlRkhbIo%2B40b%2B7e8%2FBGnFayqYVSdHf1p4fHvRNLT5CwgHkm4xcmbxJnbsfv9dNNmWFVj9crc2Pn50fNYr%2BiSgIZaxBUokunq91D1b7q5M2zgT62A6Cyv0yzRnUBznM9gAKavZHO8ejnPjdaJ0r54YjUZaBxS%2F1QXJkVaF4cCKTPU2EDUPOg3lKeZyf5yJnBaaiACZp%2BCoL6hy5o55l4RpqgqbCuaoJUe843ZIKtTPMaJu6vfDM4%2FvhLmVoB%2B%2FzrdnE1JVOtqoocKCukKqEmbnRIeVnwjeg8Mt%2BRhox9voTX1ckfshFbcSTQA4MUOjOlafiyiJiTaDS55SQl0Oapei70OE7RM%2BkX7Ap0vjZMtUmB3SeEYrISaFKr2eA0hoVJ8zuih31kJbqv1gKyIulK9MkHEZRvISvfCmR4D0BEh%2FwMAAP%2F%2F2QuOYwAAAAZJREFUAwASL3YtQ9l3ogAAAABJRU5ErkJggg%3D%3D" /></a> <a href="https://github.com/SlashCommander"><img alt="GitHub: SlashCommander" src="https://img.shields.io/badge/GitHub-SlashCommander-3078F0?style=for-the-badge&labelColor=183048&logo=github&logoColor=white" /></a>
-</td>
-</tr>
-</table>
 
-## Tech stack
-
-<table>
-<tr>
-<td align="center" width="96"><a href="https://dotnet.microsoft.com"><img src="https://raw.githubusercontent.com/SignalFlames/.github/main/profile/assets/tech/dotnet-logo.png" alt=".NET" width="48" /></a><br /><sub><b>.NET</b></sub></td>
-<td align="center" width="96"><a href="https://learn.microsoft.com/dotnet/csharp/"><img src="https://raw.githubusercontent.com/SignalFlames/.github/main/profile/assets/tech/csharp-128.png" alt="C#" width="48" /></a><br /><sub><b>C#</b></sub></td>
-<td align="center" width="96"><a href="https://discord.com/developers/docs"><img src="https://raw.githubusercontent.com/SignalFlames/.github/main/profile/assets/tech/Discord-Symbol-Blurple.png" alt="Discord" width="58" /></a><br /><sub><b>Discord</b></sub></td>
-</tr>
-</table>
-
+<br clear="left" />
 <br />
 
 <div align="center">
