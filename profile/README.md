@@ -13,6 +13,8 @@
 
 Projects created with a love for developers.
 
+## Our Projects
+
 <a href="https://slashcommander.com"><img src="https://raw.githubusercontent.com/SignalFlames/.github/main/profile/assets/slashcommander-logo.png" alt="Slash Commander logo" width="164" align="left" /></a>
 
 <sub><b>CURRENTLY WORKING ON</b></sub>
